@@ -1,0 +1,39 @@
+{
+  "course_id": "course_20251019051456_0",
+  "course_name": "实验课程",
+  "total_actions": 4,
+  "requirements": [
+    {
+      "action_index": 0,
+      "action_name": "开合跳",
+      "target_count": 20,
+      "duration_seconds": null,
+      "completion_mode": "COUNT",
+      "rest_seconds": 10
+    },
+    {
+      "action_index": 1,
+      "action_name": "高抬腿",
+      "target_count": 20,
+      "duration_seconds": null,
+      "completion_mode": "COUNT",
+      "rest_seconds": 10
+    },
+    {
+      "action_index": 2,
+      "action_name": "高抬腿",
+      "target_count": 20,
+      "duration_seconds": null,
+      "completion_mode": "COUNT",
+      "rest_seconds": 10
+    },
+    {
+      "action_index": 3,
+      "action_name": "高抬腿",
+      "target_count": 20,
+      "duration_seconds": null,
+      "completion_mode": "COUNT",
+      "rest_seconds": 5
+    }
+  ]
+}

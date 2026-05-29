@@ -1,0 +1,37 @@
+{
+  "courses": [
+    {
+      "id": "course_20251015002541_1",
+      "name": "实验课程",
+      "description": "",
+      "actions": [],
+      "created_at": "2025-10-15T00:25:41.244052",
+      "modified_at": "2025-10-15T00:25:41.244052"
+    },
+    {
+      "id": "course_20260514043524_1",
+      "name": "课程1",
+      "description": "",
+      "actions": [
+        {
+          "id": "course_action_20260515045307264698",
+          "name": "俯卧撑",
+          "action_name": "俯卧撑",
+          "target_count": 20,
+          "sets": 1,
+          "rest_seconds": 30,
+          "coach_video_path": "",
+          "note": "",
+          "intro_prompt": "",
+          "keypoint_prompt": "",
+          "safety_prompt": "",
+          "rest_prompt": "",
+          "finish_prompt": ""
+        }
+      ],
+      "created_at": "2026-05-14T04:35:24.559032",
+      "modified_at": "2026-05-15T04:53:07.264698"
+    }
+  ],
+  "last_modified": "2026-05-15T04:53:07.264698"
+}

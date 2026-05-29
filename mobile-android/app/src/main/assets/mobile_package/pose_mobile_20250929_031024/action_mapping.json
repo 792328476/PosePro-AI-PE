@@ -1,0 +1,46 @@
+{
+  "action_mapping": [
+    {
+      "index": 0,
+      "chinese_name": "热身小跑",
+      "folder_name": "warm_up_jog"
+    },
+    {
+      "index": 1,
+      "chinese_name": "后踢腿",
+      "folder_name": "back_kick"
+    },
+    {
+      "index": 2,
+      "chinese_name": "摇绳",
+      "folder_name": "rope_jump"
+    },
+    {
+      "index": 3,
+      "chinese_name": "开合跳",
+      "folder_name": "kaihetiao"
+    },
+    {
+      "index": 4,
+      "chinese_name": "踢腿跳",
+      "folder_name": "leg_kick_jump"
+    },
+    {
+      "index": 5,
+      "chinese_name": "深蹲跳",
+      "folder_name": "squat_jump"
+    },
+    {
+      "index": 6,
+      "chinese_name": "高抬腿",
+      "folder_name": "high_knee"
+    },
+    {
+      "index": 7,
+      "chinese_name": "左右跳",
+      "folder_name": "side_jump"
+    }
+  ],
+  "version": "1.1",
+  "last_updated": "2025-10-22"
+}

@@ -1,0 +1,58 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+debug_log.txt
+运行日志.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+
+# Python packaging/build
+build/
+dist/
+*.egg-info/
+
+# Desktop portable runtime and generated data
+runtime/python/
+PosePro_Portable/runtime/python/
+desktop/runtime/python/
+desktop/recorded_actions/
+desktop/utils/video/
+desktop/utils/mp4/
+
+# Android / Gradle
+.gradle/
+.idea/
+.kotlin/
+.vscode/
+local.properties
+**/build/
+*.iml
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Android Studio captures
+captures/
+
+# Large local datasets
+*.tmp
+*.bak
+*.backup

@@ -1,0 +1,10 @@
+{
+  "sports_list": [
+    "俯卧撑",
+    "仰卧起坐",
+    "引体向上",
+    "深蹲",
+    "开合跳"
+  ],
+  "selected_model": "lstm_model_weights.pth"
+}

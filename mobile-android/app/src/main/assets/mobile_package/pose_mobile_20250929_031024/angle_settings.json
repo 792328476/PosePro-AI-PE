@@ -1,0 +1,255 @@
+{
+  "俯卧撑": {
+    "max_angle": 160,
+    "min_angle": 60,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "LEFT_SHOULDER",
+      "LEFT_ELBOW",
+      "LEFT_WRIST"
+    ],
+    "score_items": [],
+    "ideal_max_angle": 160,
+    "ideal_min_angle": 60,
+    "correction_rules": []
+  },
+  "仰卧起坐": {
+    "max_angle": 130,
+    "min_angle": 60,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "RIGHT_SHOULDER",
+      "RIGHT_HIP",
+      "RIGHT_KNEE"
+    ],
+    "score_items": [],
+    "ideal_max_angle": 130,
+    "ideal_min_angle": 60,
+    "correction_rules": []
+  },
+  "引体向上": {
+    "max_angle": 160,
+    "min_angle": 70,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "RIGHT_SHOULDER",
+      "RIGHT_ELBOW",
+      "RIGHT_WRIST"
+    ],
+    "score_items": [],
+    "ideal_max_angle": 160,
+    "ideal_min_angle": 70,
+    "correction_rules": []
+  },
+  "深蹲": {
+    "max_angle": 160,
+    "min_angle": 140,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "RIGHT_SHOULDER",
+      "RIGHT_HIP",
+      "RIGHT_KNEE"
+    ],
+    "score_items": [],
+    "ideal_max_angle": 160,
+    "ideal_min_angle": 140,
+    "correction_rules": []
+  },
+  "开合跳": {
+    "max_angle": 96.0,
+    "min_angle": 92.0,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "RIGHT_HIP",
+      "RIGHT_SHOULDER",
+      "RIGHT_ELBOW"
+    ],
+    "score_items": [],
+    "ideal_max_angle": 107.0,
+    "ideal_min_angle": 85.0,
+    "correction_rules": [
+      {
+        "name": "子角度条件1",
+        "joint_points": [
+          "NOSE",
+          "LEFT_ANKLE",
+          "RIGHT_ANKLE"
+        ],
+        "threshold_mode": "max",
+        "target_angle": 86.0,
+        "fail_count_threshold": 3,
+        "success_count_threshold": 2,
+        "voice_prompt": "跳跃时，请腿打开一点",
+        "recovery_prompt": "做得非常好，腿打开了",
+        "enabled": true,
+        "min_angle": 86.0,
+        "max_angle": 86.0
+      }
+    ]
+  },
+  "测试动作": {
+    "joint_points": [
+      "RIGHT_WRIST",
+      "RIGHT_HIP",
+      "RIGHT_KNEE"
+    ],
+    "max_angle": 150,
+    "min_angle": 80,
+    "score_items": [],
+    "ideal_max_angle": 150,
+    "ideal_min_angle": 80,
+    "correction_rules": []
+  },
+  "高抬腿": {
+    "max_angle": 145.0,
+    "min_angle": 98.0,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "LEFT_HIP",
+      "LEFT_KNEE",
+      "LEFT_ANKLE"
+    ],
+    "score_items": [],
+    "ideal_max_angle": 145.0,
+    "ideal_min_angle": 98.0,
+    "correction_rules": []
+  },
+  "提膝下压": {
+    "max_angle": 160,
+    "min_angle": 60,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "RIGHT_SHOULDER",
+      "RIGHT_ELBOW",
+      "RIGHT_WRIST"
+    ],
+    "score_items": [],
+    "ideal_max_angle": 160,
+    "ideal_min_angle": 60,
+    "correction_rules": []
+  },
+  "热身小跑": {
+    "max_angle": 93.79872031261732,
+    "min_angle": 78.90246014167589,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "RIGHT_SHOULDER",
+      "RIGHT_ELBOW",
+      "RIGHT_WRIST"
+    ],
+    "score_items": [],
+    "ideal_max_angle": 93.79872031261732,
+    "ideal_min_angle": 78.90246014167589,
+    "correction_rules": []
+  },
+  "深蹲跳": {
+    "max_angle": 168.0,
+    "min_angle": 150.0,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "LEFT_HIP",
+      "LEFT_KNEE",
+      "LEFT_ANKLE"
+    ],
+    "score_items": [],
+    "ideal_max_angle": 168.0,
+    "ideal_min_angle": 150.0,
+    "correction_rules": []
+  },
+  "后踢腿": {
+    "max_angle": 15.0,
+    "min_angle": 5.0,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "LEFT_ANKLE",
+      "RIGHT_ANKLE"
+    ],
+    "score_items": [],
+    "ideal_max_angle": 15.0,
+    "ideal_min_angle": 5.0,
+    "correction_rules": []
+  },
+  "抬腿顶肘": {
+    "max_angle": 160,
+    "min_angle": 60,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "RIGHT_SHOULDER",
+      "RIGHT_ELBOW",
+      "RIGHT_WRIST"
+    ],
+    "score_items": [],
+    "ideal_max_angle": 160,
+    "ideal_min_angle": 60,
+    "correction_rules": []
+  },
+  "胯下击掌": {
+    "max_angle": 160,
+    "min_angle": 60,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "RIGHT_SHOULDER",
+      "RIGHT_ELBOW",
+      "RIGHT_WRIST"
+    ],
+    "score_items": [],
+    "ideal_max_angle": 160,
+    "ideal_min_angle": 60,
+    "correction_rules": []
+  },
+  "摇绳跳": {
+    "max_angle": 155.0,
+    "min_angle": 143.0,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "LEFT_SHOULDER",
+      "LEFT_ELBOW",
+      "LEFT_WRIST"
+    ],
+    "score_items": [],
+    "ideal_max_angle": 155.0,
+    "ideal_min_angle": 143.0,
+    "correction_rules": []
+  },
+  "踢腿跳": {
+    "max_angle": 16.0,
+    "min_angle": 1.0,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "LEFT_ANKLE",
+      "RIGHT_ANKLE"
+    ],
+    "score_items": [],
+    "ideal_max_angle": 16.0,
+    "ideal_min_angle": 1.0,
+    "correction_rules": []
+  },
+  "左右跳": {
+    "max_angle": 16.0,
+    "min_angle": 13.0,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "score_items": [],
+    "joint_points": [
+      "LEFT_KNEE",
+      "LEFT_ANKLE"
+    ],
+    "ideal_max_angle": 16.0,
+    "ideal_min_angle": 13.0,
+    "correction_rules": []
+  }
+}

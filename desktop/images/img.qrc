@@ -1,0 +1,14 @@
+<RCC>
+  <qresource prefix="img">
+    <file>a.jpeg</file>
+    <file>exit.png</file>
+    <file>full.png</file>
+    <file>open.png</file>
+    <file>pause.png</file>
+    <file>play.png</file>
+    <file>sound.png</file>
+    <file>stop.png</file>
+    <file>icon.ico</file>
+    <file>logo.png</file>
+  </qresource>
+</RCC>

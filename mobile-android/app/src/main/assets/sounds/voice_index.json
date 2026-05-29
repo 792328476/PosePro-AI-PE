@@ -1,0 +1,57 @@
+{
+  "voice_files": {
+    "voice_01.mp3": "[小凡-激动]1个！.mp3",
+    "voice_02.mp3": "未使用",
+    "voice_03.mp3": "[小凡-激动]听我口令 ！！.mp3",
+    "voice_04.mp3": "[小凡-激动]加油！！！加油！！！.mp3",
+    "voice_05.mp3": "[小凡-激动]5个！不错！.mp3",
+    "voice_06.mp3": "[小凡-激动]保持匀速呼吸。.mp3",
+    "voice_07.mp3": "[小凡-激动]保持呼吸均......憋气~~~.mp3",
+    "voice_08.mp3": "未使用",
+    "voice_09.mp3": "[小凡-激动]手臂跟着节......微屈缓冲。.mp3",
+    "voice_10.mp3": "[小凡-激动]10个！坚持！.mp3",
+    "voice_11.mp3": "[小凡-激动]双脚并拢站......吗？___.mp3",
+    "voice_12.mp3": "[小凡-激动]跳起来！.mp3",
+    "voice_13.mp3": "[小凡-激动]膝盖可以再......高一点！！.mp3",
+    "voice_14.mp3": "[小凡-激动]脚步再轻一......注意节奏。.mp3",
+    "voice_15.mp3": "[小凡-激动]15个！真棒！.mp3",
+    "voice_16.mp3": "未使用",
+    "voice_17.mp3": "未使用",
+    "voice_18.mp3": "未使用",
+    "voice_19.mp3": "未使用",
+    "voice_20.mp3": "[小凡-激动]20个！完美！.mp3",
+    "voice_21.mp3": "[小凡-激动]接下来是高......了就开始！.mp3",
+    "voice_22.mp3": "[小凡-激动]向————......！！转！！.mp3",
+    "voice_23.mp3": "[小凡-激动]完成一半高......古德！！！.mp3",
+    "voice_24.mp3": "[小凡-激动]休息一下吧......放松~~~.mp3",
+    "voice_25.mp3": "[小凡-激动]加油！！加......最后！！！.mp3",
+    "voice_26.mp3": "[小凡-激动]已经！！完......好，！！！.mp3",
+    "voice_30.mp3": "[小凡-激动]开合跳准备......一，开始！.mp3",
+    "voice_31.mp3": "[小凡-激动]开始(语气......)！！！！.mp3",
+    "voice_32.mp3": "[小凡-激动]动作稍微慢......！重要！！.mp3",
+    "voice_33.mp3": "[小凡-激动]很好！继续......不要前倾。.mp3",
+    "voice_34.mp3": "[小凡-激动]加油！你可以的！.mp3"
+  },
+  "usage_suggestions": {
+    "training_start": ["voice_00.mp3"],
+    "action_intro": {
+      "开合跳": ["voice_11.mp3", "voice_12.mp3", "voice_30.mp3"],
+      "高抬腿": ["voice_21.mp3", "voice_03.mp3", "voice_22.mp3", "voice_31.mp3"]
+    },
+    "counting": ["voice_01.mp3", "voice_05.mp3", "voice_10.mp3", "voice_15.mp3", "voice_20.mp3"],
+    "action_guidance": {
+      "通用": ["voice_06.mp3", "voice_07.mp3", "voice_32.mp3"],
+      "开合跳": ["voice_06.mp3", "voice_07.mp3", "voice_32.mp3", "voice_09.mp3"],
+      "高抬腿": ["voice_06.mp3", "voice_07.mp3", "voice_32.mp3", "voice_13.mp3", "voice_14.mp3", "voice_33.mp3"]
+    },
+    "corrections": ["voice_06.mp3", "voice_07.mp3", "voice_09.mp3", "voice_13.mp3", "voice_14.mp3"],
+    "encouragement": ["voice_04.mp3", "voice_25.mp3", "voice_34.mp3"],
+    "final_encouragement": ["voice_04.mp3", "voice_25.mp3", "voice_34.mp3"],
+    "transition": ["voice_21.mp3"],
+    "jumping_jacks_to_high_knee": ["voice_21.mp3"],
+    "group_start": ["voice_31.mp3"],
+    "rest": ["voice_24.mp3"],
+    "completion": ["voice_23.mp3", "voice_26.mp3"],
+    "ready": ["voice_33.mp3"]
+  }
+}

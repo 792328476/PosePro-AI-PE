@@ -1,0 +1,57 @@
+{
+  "俯卧撑": {
+    "max_angle": 160,
+    "min_angle": 60,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "LEFT_SHOULDER",
+      "LEFT_ELBOW",
+      "LEFT_WRIST"
+    ]
+  },
+  "仰卧起坐": {
+    "max_angle": 130,
+    "min_angle": 60,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "RIGHT_SHOULDER",
+      "RIGHT_HIP",
+      "RIGHT_KNEE"
+    ]
+  },
+  "引体向上": {
+    "max_angle": 160,
+    "min_angle": 70,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "RIGHT_SHOULDER",
+      "RIGHT_ELBOW",
+      "RIGHT_WRIST"
+    ]
+  },
+  "深蹲": {
+    "max_angle": 160,
+    "min_angle": 140,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "RIGHT_SHOULDER",
+      "RIGHT_HIP",
+      "RIGHT_KNEE"
+    ]
+  },
+  "开合跳": {
+    "max_angle": 160,
+    "min_angle": 60,
+    "angle_weight": 1.0,
+    "stability_weight": 0.5,
+    "joint_points": [
+      "RIGHT_SHOULDER",
+      "RIGHT_ELBOW",
+      "RIGHT_WRIST"
+    ]
+  }
+}

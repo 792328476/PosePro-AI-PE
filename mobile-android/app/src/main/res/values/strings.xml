@@ -1,0 +1,65 @@
+﻿<resources>
+    <string name="app_name">PoseOnnxDemo</string>
+    <string name="mobile_package_overview">Mobile Package Overview</string>
+    <string name="package_prefix">Package: %1$s</string>
+    <string name="action_mapping">Action Mapping</string>
+    <string name="angle_settings">Angle Settings</string>
+    <string name="model_status_pending">Model status: pending</string>
+    <string name="model_status_warming_up">Model status: warming up…</string>
+    <string name="model_status_ok">Model status: OK</string>
+    <string name="model_status_failed">Model status: failed %1$s</string>
+    <string name="video_recognition">Video Recognition</string>
+    <string name="select_video">选择视频</string>
+    <string name="action_placeholder">Action: --</string>
+    <string name="confidence_placeholder">Confidence: --</string>
+    <string name="summary_placeholder">动作统计：-</string>
+    <string name="action_label">Action: %1$s</string>
+    <string name="confidence_label">Confidence: %1$s</string>
+    <string name="toast_permission_missing">缺少读取存储权限，无法选择视频</string>
+    <string name="toast_warming_up">模型正在预热，请稍候</string>
+    <string name="toast_warmup_failed">模型预热失败：%1$s</string>
+    <string name="package_placeholder">Package: --</string>
+    <string name="actions_placeholder">--</string>
+    <string name="debug_info_placeholder">调试信息：--</string>
+    <string name="logs_title">调试日志</string>
+    <string name="logs_copy">复制</string>
+    <string name="logs_empty">暂无日志</string>
+    <string name="res_label">分辨率: %1$d</string>
+    <string name="summary_item_plain">%1$s：%2$d 次</string>
+    <string name="summary_item_with_score">%1$s：%2$d 次（平均得分 %3$.1f）</string>
+    <string name="summary_unknown_action">动作 %1$d</string>
+    <string name="performance_placeholder">FPS: -- / -- | 回退: --% (0/0)</string>
+    <string name="resolution_toggle">切换分辨率</string>
+    <string name="performance_template">FPS: 解码 %1$.1f / 推理 %2$.1f | 回退 %3$.1f%% (%4$d/%5$d)</string>
+    <string name="menu_video">视频识别</string>
+    <string name="menu_live">实时识别</string>
+    <string name="hud_settings">调试设置</string>
+    <string name="hud_show_skeleton">显示骨架调试层</string>
+
+    <!-- 动作选择数组 - 课程训练中的8个动作 -->
+    <string-array name="action_names">
+        <item>热身小跑</item>
+        <item>后踢腿</item>
+        <item>摇绳跳</item>
+        <item>开合跳</item>
+        <item>踢腿跳</item>
+        <item>深蹲跳</item>
+        <item>高抬腿</item>
+        <item>左右跳</item>
+    </string-array>
+    <string name="course_training_title_fallback">课程训练</string>
+    <string name="course_training_back">返回课程选择</string>
+    <string name="course_training_subtitle">准备好后点击下方按钮开始实时动作识别训练。</string>
+    <string name="course_training_start">开始训练</string>
+    <string name="course_training_subtitle_with_name">准备好后点击下方按钮开始“%1$s”训练。</string>
+    <string name="course_training_alias_label">动作别名：%1$s</string>
+    <string name="course_training_alias_unknown">暂无别名</string>
+    <string name="course_training_index_label">动作编号：%1$d</string>
+    <string name="course_training_index_unknown">动作编号：-</string>
+    <string name="course_training_invalid_action">未能识别有效的课程动作，无法开始训练。</string>
+</resources>
+
+
+
+
+

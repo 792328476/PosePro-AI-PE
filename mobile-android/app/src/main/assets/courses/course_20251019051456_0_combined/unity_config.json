@@ -1,0 +1,81 @@
+{
+  "format_version": "2.0",
+  "target_platform": "Unity",
+  "coordinate_system": "MediaPipe",
+  "keypoint_count": 33,
+  "keypoint_format": "[x, y, z] * 33 per frame",
+  "keypoint_names": [
+    "nose",
+    "left_eye_inner",
+    "left_eye",
+    "left_eye_outer",
+    "right_eye_inner",
+    "right_eye",
+    "right_eye_outer",
+    "left_ear",
+    "right_ear",
+    "mouth_left",
+    "mouth_right",
+    "left_shoulder",
+    "right_shoulder",
+    "left_elbow",
+    "right_elbow",
+    "left_wrist",
+    "right_wrist",
+    "left_pinky",
+    "right_pinky",
+    "left_index",
+    "right_index",
+    "left_thumb",
+    "right_thumb",
+    "left_hip",
+    "right_hip",
+    "left_knee",
+    "right_knee",
+    "left_ankle",
+    "right_ankle",
+    "left_heel",
+    "right_heel",
+    "left_foot_index",
+    "right_foot_index"
+  ],
+  "unity_bone_mapping": {
+    "Hips": 23,
+    "Spine": 11,
+    "Chest": 11,
+    "Neck": 0,
+    "Head": 0,
+    "LeftShoulder": 11,
+    "LeftUpperArm": 11,
+    "LeftLowerArm": 13,
+    "LeftHand": 15,
+    "RightShoulder": 12,
+    "RightUpperArm": 12,
+    "RightLowerArm": 14,
+    "RightHand": 16,
+    "LeftUpperLeg": 23,
+    "LeftLowerLeg": 25,
+    "LeftFoot": 27,
+    "RightUpperLeg": 24,
+    "RightLowerLeg": 26,
+    "RightFoot": 28
+  },
+  "coordinate_notes": {
+    "x": "0.0-1.0, normalized screen space, left to right",
+    "y": "0.0-1.0, normalized screen space, top to bottom (需要在Unity中反转为bottom to top)",
+    "z": "depth value relative to camera, smaller = closer"
+  },
+  "unity_integration_guide": {
+    "playback_mode": "loop",
+    "interpolation": "linear",
+    "coordinate_transform": {
+      "y_axis": "invert",
+      "scale": "multiply by screen size or avatar height"
+    },
+    "real_time_comparison": {
+      "student_avatar": "driven by real-time MediaPipe",
+      "coach_avatar": "driven by pre-recorded keypoints or video",
+      "sync_method": "time-based or action-based"
+    }
+  }
+}

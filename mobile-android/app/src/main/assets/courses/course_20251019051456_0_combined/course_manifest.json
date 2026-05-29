@@ -1,0 +1,77 @@
+{
+  "course_id": "course_20251019051456_0",
+  "course_name": "实验课程",
+  "description": "",
+  "total_actions": 4,
+  "export_format": "combined_json_and_video",
+  "video_config": {
+    "size": [
+      720,
+      1280
+    ],
+    "fps": 30,
+    "format": "mp4",
+    "codec": "mp4v"
+  },
+  "actions": [
+    {
+      "index": 0,
+      "id": "开合跳_20251019053515",
+      "name": "开合跳",
+      "duration_seconds": 19.333333333333332,
+      "total_frames": 580,
+      "json_file": "actions/开合跳_20251019053515.json",
+      "json_size_kb": 1162.4853515625,
+      "skeleton_video_file": "videos/开合跳_20251019053515.mp4",
+      "skeleton_video_size_mb": 0.0,
+      "coach_video_file": "coach_videos/开合跳_20251019053515_coach.mp4",
+      "coach_video_size_mb": 20.259438514709473,
+      "has_coach_video": true
+    },
+    {
+      "index": 1,
+      "id": "高抬腿_20251019053507_set1",
+      "name": "高抬腿",
+      "duration_seconds": 24.066666666666666,
+      "total_frames": 722,
+      "json_file": "actions/高抬腿_20251019053507.json",
+      "json_size_kb": 1448.2275390625,
+      "skeleton_video_file": "videos/高抬腿_20251019053507.mp4",
+      "skeleton_video_size_mb": 0.0,
+      "coach_video_file": "coach_videos/高抬腿_20251019053507_coach.mp4",
+      "coach_video_size_mb": 24.004754066467285,
+      "has_coach_video": true
+    },
+    {
+      "index": 2,
+      "id": "高抬腿_20251019053507_set2",
+      "name": "高抬腿",
+      "duration_seconds": 24.066666666666666,
+      "total_frames": 722,
+      "json_file": "actions/高抬腿_20251019053507.json",
+      "json_size_kb": 1448.2275390625,
+      "skeleton_video_file": "videos/高抬腿_20251019053507.mp4",
+      "skeleton_video_size_mb": 0.0,
+      "coach_video_file": "coach_videos/高抬腿_20251019053507_coach.mp4",
+      "coach_video_size_mb": 24.004754066467285,
+      "has_coach_video": true
+    },
+    {
+      "index": 3,
+      "id": "高抬腿_20251019053507_set3",
+      "name": "高抬腿",
+      "duration_seconds": 24.066666666666666,
+      "total_frames": 722,
+      "json_file": "actions/高抬腿_20251019053507.json",
+      "json_size_kb": 1448.2275390625,
+      "skeleton_video_file": "videos/高抬腿_20251019053507.mp4",
+      "skeleton_video_size_mb": 0.0,
+      "coach_video_file": "coach_videos/高抬腿_20251019053507_coach.mp4",
+      "coach_video_size_mb": 24.004754066467285,
+      "has_coach_video": true
+    }
+  ],
+  "exported_at": "2025-10-20T01:07:36.122256",
+  "format_version": "2.0",
+  "unity_compatible": true
+}

@@ -1,0 +1,31 @@
+{
+  "action_mapping": [
+    {
+      "index": 0,
+      "chinese_name": "俯卧撑",
+      "folder_name": "fuwochen"
+    },
+    {
+      "index": 1,
+      "chinese_name": "仰卧起坐",
+      "folder_name": "yangwoqizuo"
+    },
+    {
+      "index": 2,
+      "chinese_name": "引体向上",
+      "folder_name": "yintixiangshang"
+    },
+    {
+      "index": 3,
+      "chinese_name": "深蹲",
+      "folder_name": "shendunsquat"
+    },
+    {
+      "index": 4,
+      "chinese_name": "开合跳",
+      "folder_name": "kaihetiao"
+    }
+  ],
+  "version": "1.0",
+  "last_updated": "2026-05-14 01:41:00"
+}
